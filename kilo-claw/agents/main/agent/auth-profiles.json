@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "profiles": {
+    "kilocode:default": {
+      "type": "api_key",
+      "provider": "kilocode",
+      "key": "eyJhbGciOiJIUzI1NiJ9.eyJ2ZXJzaW9uIjozLCJraWxvVXNlcklkIjoiNzcxZDliZTMtNjcyOS00ZTA1LWI4NGMtNTkzNzFhZmIzZmIxIiwiYXBpVG9rZW5QZXBwZXIiOm51bGwsImVudiI6InByb2R1Y3Rpb24iLCJpYXQiOjE3NzQ4MTQyNjcsImV4cCI6MTc3NzQwNjI2N30.BmTsU8h74KovDqvQBr02THd1rCANjVSIHmHBFm0id44"
+    }
+  },
+  "lastGood": {
+    "kilocode": "kilocode:default"
+  },
+  "usageStats": {
+    "kilocode:default": {
+      "errorCount": 0,
+      "lastUsed": 1775508501299
+    }
+  }
+}

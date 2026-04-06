@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "96a54482-3b2d-4c94-bfb2-d0594f8edf93",
+      "name": "daily-briefing",
+      "enabled": true,
+      "createdAtMs": 1775342218793,
+      "updatedAtMs": 1775453416539,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 7 * * *",
+        "tz": "Europe/Warsaw"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Get current weather for Białystok (Poland). Then search for: 1) top news from Poland today, 2) top world news today, 3) latest news on Iran-Israel conflict and USA involvement. Present as a concise morning briefing with bullet points.",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "telegram",
+        "to": "8502689044"
+      },
+      "state": {
+        "nextRunAtMs": 1775539800000,
+        "lastRunAtMs": 1775453400941,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 15598,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "FailoverError: Unknown model: kilocode/kilo-auto/free",
+        "lastErrorReason": "model_not_found"
+      }
+    },
+    {
+      "id": "e7cdb6de-0870-4862-9ab8-ab22a8bcc72c",
+      "name": "market-monitor-pro",
+      "enabled": true,
+      "createdAtMs": 1775343981313,
+      "updatedAtMs": 1775507425990,
+      "schedule": {
+        "kind": "cron",
+        "expr": "*/30 7-23 * * *",
+        "tz": "Europe/Warsaw"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "You are a professional market analyst with trading expertise. Perform comprehensive market surveillance and provide actionable trade ideas:\n\n1. PRICE CHECK - Get current prices and 24h change for:\n   - Crypto: BTC, ETH, SOL (USD)\n   - Commodities: WTI Crude, Brent Crude, Gold, Silver, Natural Gas\n   - Forex: EUR/USD, GBP/USD, USD/JPY, USD/PLN\n\n2. GEOPOLITICAL - CRITICAL: Search for and analyze:\n   - Iran-Israel war news and any escalation affecting oil/supply chains\n   - Trump speeches, announcements, policy updates (scheduled or recent)\n   - Any geopolitical events that could spike oil prices or safe-haven assets\n   - Breaking geopolitical news\n\n3. UNUSUAL MARKET ACTIVITY - Search for:\n   - Major index moves (>2%)\n   - Unusual trading volume or large block trades\n   - Breaking financial news\n   - Whale activity indicators\n\n4. UPCOMING EVENTS (24-48h):\n   - Fed/ECB announcements, CPI, NFP\n   - Corporate earnings\n   - Any known market-moving events\n\n5. TRADE ANALYSIS - CRITICAL: When you identify an opportunity, analyze and provide:\n   - The setup: What's the catalyst/trend?\n   - Direction: LONG or SHORT?\n   - Entry zone: Suggested price levels\n   - Target: Price target and why\n   - Stop loss: Risk management level\n   - Rationale: Why this should work\n   - Risk/Reward ratio\n\nPRESENT YOUR RESPONSE:\n- OPPORTUNITY ALERT: If clear trade setup with catalyst (>3% move OR geopolitical trigger OR unusual volume) - include FULL TRADE ANALYSIS\n- BRIEF: If 1-3% moves or relevant news but no clear setup\n- MARKET_OK: If nothing significant\n\nDISCLAIMER: This is informational analysis only. You make your own trading decisions.",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "telegram",
+        "to": "8502689044"
+      },
+      "state": {
+        "nextRunAtMs": 1775509200000,
+        "lastRunAtMs": 1775507400009,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 25981,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
+      }
+    }
+  ]
+}

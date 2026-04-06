@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "96a54482-3b2d-4c94-bfb2-d0594f8edf93",
+      "name": "daily-briefing",
+      "enabled": true,
+      "createdAtMs": 1775342218793,
+      "updatedAtMs": 1775342218793,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 7 * * *",
+        "tz": "Europe/Warsaw"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Get current weather for Białystok (Poland). Then search for: 1) top news from Poland today, 2) top world news today, 3) latest news on Iran-Israel conflict and USA involvement. Present as a concise morning briefing with bullet points.",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "telegram",
+        "to": "8502689044"
+      },
+      "state": {
+        "nextRunAtMs": 1775367000000
+      }
+    }
+  ]
+}

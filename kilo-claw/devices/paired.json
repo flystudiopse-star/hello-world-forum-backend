@@ -1,0 +1,120 @@
+{
+  "6cedc21c1555e7382b9671c1db8eb99e993e9623165fb36ea68396a619f99f37": {
+    "deviceId": "6cedc21c1555e7382b9671c1db8eb99e993e9623165fb36ea68396a619f99f37",
+    "publicKey": "5_g_hljJbR_kZdBi0aqi9yQ7eIqDLZCkzHgGxZ0vy7U",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "0ZP-C_cVbnh5qB9VXYzPuSIxPJc6-avDnUT2WsOELC8",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1774814531898
+      }
+    },
+    "createdAtMs": 1774814531898,
+    "approvedAtMs": 1774814531898
+  },
+  "f05bab22ef3692075d02a9c5ac992ba7c5b05c31e9c3a753d02e064f8010963c": {
+    "deviceId": "f05bab22ef3692075d02a9c5ac992ba7c5b05c31e9c3a753d02e064f8010963c",
+    "publicKey": "KuURaZD4sEYLem5kpQDqIqP5FI8LkK-IT-a8Mwf-XLk",
+    "platform": "Linux armv81",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "ZwIAtmQrK04mnpwth5MlrxPPsKAXI3M_BiD311ZzBhE",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1775257085881
+      }
+    },
+    "createdAtMs": 1775257085881,
+    "approvedAtMs": 1775257085881
+  },
+  "ef698fee8ffb0e0a974a1af15f5149608c0bea622b1c86fdc139fd469a5d8831": {
+    "deviceId": "ef698fee8ffb0e0a974a1af15f5149608c0bea622b1c86fdc139fd469a5d8831",
+    "publicKey": "DiFKRPOFamJfegQnk0cq9rXSOoERAlsMS49ZbqhWa20",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "whiEoPZqYESowtUJpm1mGQ07_mvChhBLJRUTyFhILr4",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1775278913970,
+        "rotatedAtMs": 1775342218772
+      }
+    },
+    "createdAtMs": 1775278913970,
+    "approvedAtMs": 1775342218772
+  }
+}

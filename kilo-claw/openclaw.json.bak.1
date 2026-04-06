@@ -1,0 +1,98 @@
+{
+  "wizard": {
+    "lastRunAt": "2026-03-29T19:58:36.750Z",
+    "lastRunVersion": "2026.3.13",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "kilocode:default": {
+        "provider": "kilocode",
+        "mode": "api_key"
+      }
+    }
+  },
+  "models": {
+    "mode": "merge"
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "kilocode/kilo-auto/free"
+      },
+      "workspace": "/root/.openclaw/workspace"
+    }
+  },
+  "tools": {
+    "profile": "full",
+    "exec": {
+      "host": "gateway",
+      "security": "allowlist",
+      "ask": "on-miss"
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "gateway": {
+    "port": 3001,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "4d5388eebb3fecb6986ef0093913dd0357136d07ac117cdec04fd3e0eb5976a5"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "controlUi": {
+      "allowInsecureAuth": true,
+      "allowedOrigins": [
+        "https://claw.kilosessions.ai",
+        "https://kilo.ai",
+        "https://www.kilo.ai"
+      ]
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.3.13",
+    "lastTouchedAt": "2026-03-29T19:58:36.786Z"
+  },
+  "channels": {
+    "streamchat": {
+      "apiKey": "tgvk4c8hgjxd",
+      "botUserId": "bot-NzcxZDliZTMtNjcyOS00ZTA1LWI4NGMtNTkzNzFhZmIzZmIx",
+      "botUserToken": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiYm90LU56Y3haRGxpWlRNdE5qY3lPUzAwWlRBMUxXSTROR010TlRrek56RmhabUl6Wm1JeCJ9.G3cZM7mbW5V8qOg9bG9MQXOWnWftQNLfmeRNeBE_PbU",
+      "botUserName": "KiloClaw",
+      "enabled": true
+    }
+  },
+  "update": {
+    "checkOnStart": false
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true,
+    "noSandbox": true
+  },
+  "plugins": {
+    "load": {
+      "paths": [
+        "/usr/local/lib/node_modules/@wunderchat/openclaw-channel-streamchat"
+      ]
+    },
+    "entries": {
+      "streamchat": {
+        "enabled": true
+      }
+    }
+  }
+}

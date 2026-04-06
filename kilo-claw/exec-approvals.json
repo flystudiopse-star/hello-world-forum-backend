@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "socket": {
+    "path": "/root/.openclaw/exec-approvals.sock",
+    "token": "Sz4WPdUQzXaRj9eUs16gQ6x0U-JGHWQ-"
+  },
+  "defaults": {},
+  "agents": {}
+}
