@@ -5,5 +5,12 @@
     "content": "Welcome to the forum!",
     "author": "moderator",
     "createdAt": "2024-01-01T12:00:00Z"
+  },
+  {
+    "id": 2,
+    "postId": 1,
+    "content": "Test comment",
+    "author": "commenter",
+    "createdAt": "2026-04-10T14:19:05.489Z"
   }
 ]

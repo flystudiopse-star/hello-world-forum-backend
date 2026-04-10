@@ -5,5 +5,12 @@
     "content": "This is my first post on the forum.",
     "author": "admin",
     "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Test post",
+    "content": "Content test",
+    "author": "tester",
+    "createdAt": "2026-04-10T14:19:03.433Z"
   }
 ]
