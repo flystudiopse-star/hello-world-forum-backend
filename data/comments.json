@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "postId": 1,
+    "content": "Welcome to the forum!",
+    "author": "moderator",
+    "createdAt": "2024-01-01T12:00:00Z"
+  }
+]
